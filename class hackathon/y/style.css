@@ -1,0 +1,370 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Emilys Candy", serif;
+   font-weight: 400;
+   font-style: normal;
+
+}
+
+/* navbar */
+
+.navbar{
+    width: 100%;
+    background-color: rgb(164, 121, 121);
+    color: black;
+    padding: 15px 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .navbar-logo h1{
+  font-family: "Emilys Candy", serif;
+  font-weight: 400;
+  font-style: normal;
+
+   font-size: 35px;
+   font-weight: bolder;
+   color: darkorange;
+
+}
+
+.navbar .navbar-logo h1 span{
+  font-family: "Emilys Candy", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: large;
+  font-weight: lighter;
+  color: red;
+}
+
+.navbar ul{
+    list-style: none;
+    gap: 25px;
+    display: flex;
+}
+
+.navbar ul li{
+    position: relative;
+}
+
+.navbar ul li a{
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+    transition: 0.3s ease;
+}
+
+.navbar ul li a::before{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background-color: cadetblue;
+    transition: 0.3s ease;
+}
+
+
+.navbar ul li a:hover{
+    color:darkblue;
+}
+
+.navbar ul li a:hover::before{
+    width: 100%;
+}
+
+.navbar-search{
+    display: flex;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+.navbar-search input{
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 17px;
+  margin-right: 10px;
+  width: 400px;
+ background-color: rgb(110, 76, 76);
+ color: black;
+ cursor: pointer;
+ transition: 0.3s ease; 
+}
+.navbar-search input:hover{
+    background-color: lightcoral;
+}
+
+.navbar-search input :focus{
+    width: 200px;
+    background-color: lightcoral;
+}
+
+.navbar-search button{
+    font-size: 17px;
+    padding: 7px 15px;
+    background-color: rgb(110, 76, 76);
+    color: black;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.navbar-search button:hover{
+    background-color: lightcoral;
+}
+
+/* hero-section */
+
+.hero-section{
+   
+    background-image: url(img/herobanner.jpg);
+    background-size: cover;
+    height: 700px;
+    background-repeat: no-repeat;
+    font-family: "Emilys Candy", serif;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    justify-content: center;
+    align-items: self-end,
+
+}
+
+
+ .hero-section .hero-msg p{
+    color:white;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: x-large;
+    bottom: 400px;
+    padding-left: 500px;
+    position: relative;
+    width: 100%;
+    margin-bottom: 100px;
+}
+
+
+
+
+/* cards-section */
+
+.main{
+    
+}
+
+.cards{
+    width: 20%;
+    background-color: rgb(199, 92, 110);
+    border-radius: 5px;
+    margin: 40px;
+    box-shadow: 2px 2px 10px black;
+    display: inline-block;
+}
+
+
+.img img{
+    width: 100%;
+    border-top-right-radius: 5px;
+     border-top-left-radius: 5px;
+}
+
+.title{
+    text-align: center;
+    color: aliceblue;
+    padding: 5px;
+}
+
+.des{
+    text-align: center;
+    color: aliceblue;
+    padding: 6px;
+}
+
+button{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background-color:rgb(229, 156, 20);
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 15px;
+    cursor: pointer;
+    
+
+}
+
+button:hover{
+    background-color: black;
+    color: white;
+    transition: .5s;
+    
+}
+
+
+
+/* products */
+
+
+.men img{
+    width: 250px;
+    height: 250px;
+    padding-left: 20px ;
+    margin-top: 130px;
+}
+
+.men h2{
+    font-family: sans-serif;
+    font-size: x-large;
+    padding-left: 65px;
+}
+
+
+.women img{
+    position: absolute;
+    top: 267%;
+    left: 30%;
+    width: 250px;
+    height: 250px;
+    padding-left: 20px ;
+    margin-top: 90px;
+}
+
+.women h2{
+    position: absolute;
+    top: 314%;
+    left:29% ;
+    font-family: sans-serif;
+    font-size: x-large;
+    padding-left: 65px;
+}
+
+.men1 img{
+    position: absolute;
+    top: 267%;
+    left: 55%;
+    width: 250px;
+    height: 250px;
+    padding-left: 20px ;
+    margin-top: 90px;
+}
+
+.men1 h2{
+    position: absolute;
+    top: 314%;
+    left:57% ;
+    font-family: sans-serif;
+    font-size: x-large;
+    padding-left: 65px;
+}
+
+
+.uni img{
+    position: absolute;
+    top: 267%;
+    left: 80%;
+    width: 250px;
+    height: 250px;
+    padding-left: 20px ;
+    margin-top: 90px;
+}
+
+.uni h2{
+    position: absolute;
+    top: 314%;
+    left:82% ;
+    font-family: sans-serif;
+    font-size: x-large;
+    padding-left: 65px;
+}
+
+.girl img{
+    width: 250px;
+    height: 250px;
+    padding-left: 20px ;
+    margin-top: 130px;
+}
+
+.girl h2{
+    font-family: sans-serif;
+    font-size: x-large;
+    padding-left: 65px;
+}
+
+.girl1 img{
+    position: absolute;
+    top: 396%;
+    left: 30%;
+    width: 250px;
+    height: 250px;
+    padding-left: 20px ;
+    margin-top: 90px;
+}
+
+.girl1 h2{
+    position: absolute;
+    top: 442%;
+    left:31% ;
+    font-family: sans-serif;
+    font-size: x-large;
+    padding-left: 65px;
+}
+
+.boydress img{
+    position: absolute;
+    top: 396%;
+    left: 55%;
+    width: 250px;
+    height: 250px;
+    padding-left: 20px ;
+    margin-top: 90px;
+}
+
+.boydress h2{
+    position: absolute;
+    top: 442%;
+    left:57% ;
+    font-family: sans-serif;
+    font-size: x-large;
+    padding-left: 65px;
+}
+
+
+.boy img{
+    position: absolute;
+    top: 396%;
+    left: 80%;
+    width: 250px;
+    height: 250px;
+    padding-left: 20px ;
+    margin-top: 90px;
+}
+
+.boy h2{
+    position: absolute;
+    top: 442%;
+    left:82% ;
+    font-family: sans-serif;
+    font-size: x-large;
+    padding-left: 65px;
+}
+
+/* footer */
+
+
+
+footer{
+    margin-top: 50px;
+    background-color:  rgb(164, 121, 121);
+    color: black;
+    text-align: center;
+    padding:5px;
+    font-size: 14px;
+}
